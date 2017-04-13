@@ -18,3 +18,5 @@ See the file in our repository at `spec/fixtures/dropbox/example_batch_ingest/ba
 Run the batch ingest as usual with `bundle exec rake avalon:batch:ingest`. The objects with IDs `avalon:90210` and `avalon:11235` will have their titles and languages updated.
 
 The feature currently will not ingest files as part of the update -- if you include a 'File' column with a 'Media Object' column, the update will fail. (This might be included in a future update to this feature.)
+
+All of the descriptive metadata fields listed in the batch ingest documentation should be available for update with this feature.
