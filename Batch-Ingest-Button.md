@@ -15,4 +15,15 @@ As per the instructions, the existence of error, processed, or processing files 
 ### Step 3: navigate to the collection page
 
 Typically, the route taken is Browse --> Manage Content --> (Collection name, e.g. Chris stuff)
+
 [[images/batch-import-button-collection-page.png]]
+
+### Step 4: Press the "Batch ingest" button
+
+[[images/batch-import-button-buttons.png]]
+
+Notes:
+
+* A log of the most recent ingest can be viewed with the "View most recent batch ingest log" button.
+* An error will be shown if there is an error file in the dropbox directory. Similarly if there is a 'processed' or 'processing' file.
+
