@@ -15,4 +15,4 @@ As per the instructions, the existence of error, processed, or processing files 
 ### Step 3: navigate to the collection page
 
 Typically, the route taken is Browse --> Manage Content --> (Collection name, e.g. Chris stuff)
-
+[[images/batch-import-button-collection-page.png]]
