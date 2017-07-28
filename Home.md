@@ -1,10 +1,10 @@
 Welcome to the University of Alberta Avalon (a.k.a. ERA+AV) wiki!
 
+Our code base is forked from the upstream Avalon Media System project. You can find a list of our customizations here:
+
+[Customizations](Customizations)
+
 ## Features
 
 * [Batch Update](Batch-Update)
 * [Batch Ingest Button](Batch-Ingest-Button)
-
-## Demos
-
-* [Batch Update & Ingest Button](Demo/Batch-Update-Ingest-Button)
