@@ -1,5 +1,9 @@
 Our code base is forked from the Avalon Media System. Below are the ways in which we differ from the upstream project.
 
+### Version
+
+* Our project is forked from **Avalon 5.1.5**, whereas the upstream project is currently at version **6.1**.
+
 ### Look and Feel
 
 * Our project has branding that is specific to the **University of Alberta**
